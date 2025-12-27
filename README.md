@@ -2,6 +2,8 @@
 
 Shake your Android device to toggle auto-rotation settings.
 
+> **Note**: This project is 100% vibe-coded with Claude.
+
 ## Features
 
 - **Shake Detection**: Uses accelerometer sensor to detect device shaking
