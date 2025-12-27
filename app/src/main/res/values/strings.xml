@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shakeyroo</string>
+    <string name="btn_start_service">서비스 시작</string>
+    <string name="btn_stop_service">서비스 중지</string>
+    <string name="status_service_running">서비스 실행 중</string>
+    <string name="status_service_stopped">서비스 중지됨</string>
+    <string name="status_permission_required">WRITE_SETTINGS 권한 필요</string>
+    <string name="btn_grant_permission">권한 설정으로 이동</string>
+    <string name="notification_channel_name">흔들기 감지 서비스</string>
+    <string name="notification_channel_description">흔들어서 회전 감지 서비스 알림</string>
+    <string name="notification_title">Shakeyroo 실행 중</string>
+    <string name="notification_text">흔들어서 회전 감지 중...</string>
+    <string name="notification_action_stop">서비스 종료</string>
+    <string name="toast_rotation_enabled">자동 회전 켜짐</string>
+    <string name="toast_rotation_disabled">자동 회전 꺼짐</string>
+
+    <!-- 모드 설정 -->
+    <string name="label_mode">동작 모드</string>
+    <string name="mode_toggle">자동 회전 On/Off 토글</string>
+    <string name="mode_portrait">세로 고정 ↔ 자동 회전</string>
+
+    <!-- 감도 설정 -->
+    <string name="label_sensitivity">흔들림 감도</string>
+    <string name="sensitivity_high">민감</string>
+    <string name="sensitivity_low">둔감</string>
+    <string name="sensitivity_level_0">매우 민감</string>
+    <string name="sensitivity_level_1">민감</string>
+    <string name="sensitivity_level_2">보통</string>
+    <string name="sensitivity_level_3">둔감</string>
+    <string name="sensitivity_level_4">매우 둔감</string>
+</resources>
